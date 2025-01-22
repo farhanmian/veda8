@@ -1,0 +1,13 @@
+.section {
+  background: #ee9ca7; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to left bottom,
+    #fae4e698,
+    #ee9ca7a1
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to left bottom,
+    #fae1e48c,
+    #ee9ca798
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
